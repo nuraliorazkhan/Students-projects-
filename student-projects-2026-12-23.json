@@ -1,0 +1,72 @@
+[
+  {
+    "title": "E-Commerce Web Platform",
+    "category": "Web Development",
+    "student": "Aidar Serik",
+    "deadline": "2026-12-20",
+    "comment": "",
+    "completed": false,
+    "tasks": [
+      {
+        "t": "Wireframes & UI Design",
+        "d": true
+      },
+      {
+        "t": "Responsive Frontend Layout",
+        "d": true
+      },
+      {
+        "t": "Payment API Integration",
+        "d": false
+      },
+      {
+        "t": "Final Testing & Deploy",
+        "d": false
+      }
+    ]
+  },
+  {
+    "title": "Campus Navigation App",
+    "category": "Mobile App",
+    "student": "Dana Nur",
+    "deadline": "2026-12-12",
+    "comment": "",
+    "completed": false,
+    "tasks": [
+      {
+        "t": "Requirements Analysis",
+        "d": true
+      },
+      {
+        "t": "Interactive Map Module",
+        "d": true
+      },
+      {
+        "t": "Presentation & Report",
+        "d": false
+      }
+    ]
+  },
+  {
+    "title": "Library Database Architecture",
+    "category": "Data & Databases",
+    "student": "Ali Bek",
+    "deadline": "2026-12-10",
+    "comment": "Clean normalization and fast SQL queries. Great work!",
+    "completed": true,
+    "tasks": [
+      {
+        "t": "ER Diagram",
+        "d": true
+      },
+      {
+        "t": "PostgreSQL Scripts & Indexes",
+        "d": true
+      },
+      {
+        "t": "Query Optimization",
+        "d": true
+      }
+    ]
+  }
+]
